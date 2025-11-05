@@ -1,1 +1,3 @@
-print("I wanna kill my mom (kill my mom I wanna kill my dad (urder him) I wanna kill my grandma (grandma) Kill my grandmaI wanna kill my mom (kill my mom)I wanna kill my dad murder him I wanna kill my grandma grandma Kill my grandma")
+print ("baba")
+
+print("aaaaaaaaaa")
